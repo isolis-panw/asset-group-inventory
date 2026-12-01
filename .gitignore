@@ -1,0 +1,5 @@
+.env
+*.csv
+*.xlsx
+*.xls
+*.json.DS_Store
